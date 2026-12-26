@@ -1,4 +1,4 @@
-# W3C WAI Frontend Accessibility Claude Code Skill
+## W3C WAI Frontend Accessibility Claude Code Skill
 
 This repository contains a project-level Claude Code skill for auditing, implementing, and reviewing front-end accessibility using W3C WAI standards and guidelines.
 
