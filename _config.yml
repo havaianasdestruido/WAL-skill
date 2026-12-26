@@ -1,0 +1,5 @@
+# Canonical/og:url base. Without url+baseurl, the GitHub Pages Jekyll
+# build falls back to https://havaianasdestruido.github.io/WAL-skill/,
+# even though the site is served from the custom domain.
+url: https://pato.is-a.dev
+baseurl: /WAL-skill
