@@ -3,3 +3,16 @@
 # even though the site is served from the custom domain.
 url: https://pato.is-a.dev
 baseurl: /WAL-skill
+title: WAL-skill
+description: >-
+  Claude Code skill for auditing, implementing and reviewing front-end
+  accessibility with W3C WAI standards, WCAG 2.2 AA and WAI-ARIA patterns.
+lang: en
+
+# README heading is an h2 (layout renders the site title as h1), so the
+# page title for titles-from-headings/seo-tag is set here instead.
+defaults:
+  - scope:
+      path: "README.md"
+    values:
+      title: "W3C WAI Accessibility Skill"
